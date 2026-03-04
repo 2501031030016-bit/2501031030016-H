@@ -1,0 +1,44 @@
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+header {
+  background: #222;
+  color: rgb(235, 12, 12);
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px;
+  background: #f4f4f4;
+}
+
+button {
+  padding: 10px 20px;
+  background: orange;
+  border: none;
+  color: white;
+}
+
+.products {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  width: 150px;
+}
